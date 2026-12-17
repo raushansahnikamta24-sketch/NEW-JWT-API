@@ -17,8 +17,8 @@ urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
 app = Flask(__name__)
 
-AES_KEY = b'Yg&tc%DEuh6%Zc^8'
-AES_IV = b'6oyZDr22E3ychjM%'
+AES_KEY = b'4>!?DMF*4U+:T$.4'
+AES_IV = b'tru1*eN!tIC.b}j~'
 
 
 def encrypt_message(plaintext):
@@ -61,7 +61,7 @@ def build_majorlogin(open_id, access_token, platform_type=4):
     p += enc_str(3, "2026-09-30 04:21:02")
     p += enc_str(4, "free fire")
     p += enc_int(5, 1)
-    p += enc_str(7, "2.132.4")
+    p += enc_str(7, "2.135.1")
     p += enc_str(8, "Android OS 12 / API-31 (SP1A.210812.016)")
     p += enc_str(9, "Handheld")
     p += enc_str(10, "Jio")
@@ -101,7 +101,7 @@ def build_majorlogin(open_id, access_token, platform_type=4):
     p += enc_int(78, 2)
     p += enc_int(79, 1)
     p += enc_str(81, "32")
-    p += enc_str(83, "2019118525")
+    p += enc_str(83, "2019118643")
     p += enc_int(85, 3)
     p += enc_str(86, "OpenGLES3")
     p += enc_int(87, 4095)
@@ -122,7 +122,7 @@ def build_majorlogin(open_id, access_token, platform_type=4):
     return p
 
 
-def build_majorregister(open_id, access_token, nickname="Raushan0107"):
+def build_majorregister(open_id, access_token, nickname="Anurag6281"):
     p = b''
     p += enc_str(1, nickname)
     p += enc_str(2, open_id)
@@ -133,7 +133,7 @@ def build_majorregister(open_id, access_token, nickname="Raushan0107"):
     p += enc_int(13, 1)
     p += enc_int(16, 2)
     p += enc_str(15, "en")
-    p += enc_str(20, "1.132.6")
+    p += enc_str(20, "1.135.1")
     p += enc_int(21, 4)
     return p
 
@@ -288,7 +288,7 @@ def oauth_guest():
         "X-GA": "v1 1",
         "X-Unity-Version": "2018.4.12f1",
         "X-GA-SV": "1790742062",
-        "ReleaseVersion": "OB55"
+        "ReleaseVersion": "OB56"
     }
 
     try:
